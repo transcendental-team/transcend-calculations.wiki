@@ -7,8 +7,23 @@
 
 ***
 ## User Interface
+### Buttons
+* **Button** : A button is an 
 
-***
+* **Number Button** : A number button is a button 
+
+* **Transcendental Function Button** : 
+
+* **Binary Operation Button** : 
+
+###Display
+
+* **Display** : The display is the area at the top of screen (WHICH SCREEN). The display is divided into two components: the progress display and the result display.
+
+* **Progress Display** : The upper portion of the display, which is originally blank, and displays the user inputs in real time as the user presses buttons.
+
+* **Result Display** : The lower portion of the display. The result display is originally blank, 
 
 ## Functions
-* **Transcendental Function**
+* **Transcendental Function** : 
+* **Binary Operation** : 
