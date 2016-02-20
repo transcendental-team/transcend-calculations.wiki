@@ -18,11 +18,11 @@
 
 ###Display
 
-* **Display** : The display is the area at the top of screen (WHICH SCREEN). The display is divided into two components: the progress display and the result display.
+* **Display** : The display is the area at the top of the main screen. The display is divided into two components: the progress display and the result display.
 
 * **Progress Display** : The upper portion of the display, which is originally blank, and displays the user inputs in real time as the user presses buttons.
 
-* **Result Display** : The lower portion of the display. The result display is originally blank, 
+* **Result Display** : The lower portion of the display. The result display is originally empty. When the user presses the "=" button, the system evaluates the input and displays the result in the result display.
 
 ## Functions
 * **Transcendental Function** : 
