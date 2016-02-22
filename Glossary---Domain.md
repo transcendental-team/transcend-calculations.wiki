@@ -53,7 +53,7 @@
 
 * **Android software development** : Android software development is the process by which new applications are created for the Android operating system. Applications are usually developed in Java programming language using the Android software development kit (SDK) (wiki)
 
-* ** Cursor** :  A small, flashing vertical line showing where a typed character will appear.
+* **Cursor** :  A small, flashing vertical line showing where a typed character will appear.
 
-* ** Expression** : A combination of numbers, variables, operators, and functions. For example, 5+3, sin(cos(X)), and X are all expressions.
+* **Expression** : A combination of numbers, variables, operators, and functions. For example, 5+3, sin(cos(X)), and X are all expressions.
 
