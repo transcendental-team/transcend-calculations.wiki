@@ -38,7 +38,20 @@
 
 * **Result Display** : The lower portion of the display. The result display is originally empty. When the user presses the "=" button, the system evaluates the input and displays the result in the result display.
 
+* **Default** : A standard characteristic or value which the calculator assumes without specification. For example, the default unit of Angle is radian.
+
 ## Functions
 * **Transcendental Function** : Transcendental Function cannot be expressed in terms of a finite sequence of the algebraic operations of addition, multiplication, and root extraction. Examples of transcendental functions include the exponential function, the logarithm, and the trigonometric functions.
 
 * **Binary Operation** : 
+
+### Error : An error is when an unexpected condition occurs, and the calculator displays a message to attempt to tell you what went wrong. 
+
+### Terminology
+
+* **Android software development** : Android software development is the process by which new applications are created for the Android operating system. Applications are usually developed in Java programming language using the Android software development kit (SDK) (wiki)
+
+** Cursor** :+1:  A small, flashing vertical line showing where a typed character will appear.
+
+** Expression** : A combination of numbers, variables, operators, and functions. For example, 5+3, sin(cos(X)), and X are all expressions.
+
