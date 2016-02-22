@@ -25,5 +25,6 @@
 * **Result Display** : The lower portion of the display. The result display is originally empty. When the user presses the "=" button, the system evaluates the input and displays the result in the result display.
 
 ## Functions
-* **Transcendental Function** : 
+* **Transcendental Function** : Transcendental Function cannot be expressed in terms of a finite sequence of the algebraic operations of addition, multiplication, and root extraction. Examples of transcendental functions include the exponential function, the logarithm, and the trigonometric functions.
+
 * **Binary Operation** : 
