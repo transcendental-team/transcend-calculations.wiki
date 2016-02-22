@@ -26,6 +26,10 @@
 
 * **Binary Operation Button** : 
 
+* **Other Button** : 
+
+* **Ans** : The previous answers that were stored in calculator. The calculator also keeps a history of the last few statement entered in on the home screen.
+
 ###Display
 
 * **Display** : The display is the area at the top of the main screen. The display is divided into two components: the progress display and the result display.
