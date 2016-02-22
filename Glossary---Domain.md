@@ -45,13 +45,15 @@
 
 * **Binary Operation** : 
 
-### Error : An error is when an unexpected condition occurs, and the calculator displays a message to attempt to tell you what went wrong. 
+### Error : 
+
+* **Error** : An error is when an unexpected condition occurs, and the calculator displays a message to attempt to tell you what went wrong. 
 
 ### Terminology
 
 * **Android software development** : Android software development is the process by which new applications are created for the Android operating system. Applications are usually developed in Java programming language using the Android software development kit (SDK) (wiki)
 
-** Cursor** :+1:  A small, flashing vertical line showing where a typed character will appear.
+* ** Cursor** :  A small, flashing vertical line showing where a typed character will appear.
 
-** Expression** : A combination of numbers, variables, operators, and functions. For example, 5+3, sin(cos(X)), and X are all expressions.
+* ** Expression** : A combination of numbers, variables, operators, and functions. For example, 5+3, sin(cos(X)), and X are all expressions.
 
