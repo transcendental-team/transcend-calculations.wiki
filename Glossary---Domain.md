@@ -14,6 +14,16 @@
 
 * **Transcendental Function Button** : 
 
+* **sinh** :Hyperbolic sine of argument in radians. sinh(X) returns the hyperbolic sine of the radians of X. The function's domains and ranges exclude complex values. 
+
+* **sin** :Symbolic sine function of argument in radians. sinh(X) returns the sine function of the radian X. The function's domains and ranges exclude complex values.  The sine of an angle, α, defined with reference to a right angled triangle is sin(α)=(poopsite side)/hypotenuse
+
+* **√** :Square root. √X returns the square root of value X. √X doesn't produce complex results.
+
+* **10^** : Exponential, 10^ X returns the exponential of 10 for value X. X does not support complex numbers.
+
+* **ln** : ln(x) returns the natural logarithm ln(x) of value X. The ln function does not support negative and complex numbers. Natural logarithm is defined for all arguments X ≠ 0.
+
 * **Binary Operation Button** : 
 
 ###Display
