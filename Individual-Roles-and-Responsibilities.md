@@ -59,8 +59,7 @@
 * Use case writing
 * Use case model diagram (with Chao)
 * Robustness analysis
-* Write Educator Persona 
 * Develop user interface (with Chao)
-* Develop expression parser
+* Develop and test expression parser
 * Write Decision Making Policy
 * Copy Editing
