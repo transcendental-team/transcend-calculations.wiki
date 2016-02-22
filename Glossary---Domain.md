@@ -45,7 +45,7 @@
 
 * **Binary Operation** : 
 
-### Error : 
+## Error : 
 
 * **Error** : An error is when an unexpected condition occurs, and the calculator displays a message to attempt to tell you what went wrong. 
 
