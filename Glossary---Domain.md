@@ -49,6 +49,7 @@
 
 * **Error** : An error is when an unexpected condition occurs, and the calculator displays a message to attempt to tell you what went wrong. 
 
+**
 ### Terminology
 
 * **Android software development** : Android software development is the process by which new applications are created for the Android operating system. Applications are usually developed in Java programming language using the Android software development kit (SDK) (wiki)
